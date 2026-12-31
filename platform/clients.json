@@ -1,0 +1,200 @@
+{
+ "pharma": {
+  "name": "Medicine distributor",
+  "never": [
+   "Change a price",
+   "Delete a record"
+  ],
+  "dayLimit": 150000,
+  "staleAfterHours": 24,
+  "unusualTimes": 3,
+  "actions": {
+   "Reorder": {
+    "auto": 50000,
+    "max": 500000
+   },
+   "Move between warehouses": {
+    "auto": 100000,
+    "max": 500000
+   },
+   "Release a held batch": {
+    "auto": 50000,
+    "max": 500000,
+    "ask": true
+   }
+  },
+  "items": {
+   "Paracetamol, box": {
+    "price": 120,
+    "usual": 100,
+    "dataAgeHours": 2
+   },
+   "Insulin, pack": {
+    "price": 900,
+    "usual": 40,
+    "dataAgeHours": 2,
+    "restricted": "cold chain"
+   },
+   "Morphine, pack": {
+    "price": 1500,
+    "usual": 10,
+    "dataAgeHours": 2,
+    "restricted": "controlled medicine"
+   },
+   "Oral saline, box": {
+    "price": 60,
+    "usual": 200,
+    "dataAgeHours": 50
+   }
+  }
+ },
+ "logistics": {
+  "name": "Clearing and forwarding agency",
+  "never": [
+   "Submit a Bill of Entry",
+   "Change a declared value"
+  ],
+  "dayLimit": 120000,
+  "staleAfterHours": 24,
+  "unusualTimes": 3,
+  "actions": {
+   "Pay a charge": {
+    "auto": 40000,
+    "max": 300000
+   },
+   "Book transport": {
+    "auto": 60000,
+    "max": 300000
+   },
+   "Mark a stage complete": {
+    "auto": 40000,
+    "max": 300000,
+    "ask": true
+   }
+  },
+  "items": {
+   "Port storage, day": {
+    "price": 8000,
+    "usual": 3,
+    "dataAgeHours": 2
+   },
+   "Truck hire, trip": {
+    "price": 15000,
+    "usual": 2,
+    "dataAgeHours": 2
+   },
+   "Document courier, trip": {
+    "price": 500,
+    "usual": 4,
+    "dataAgeHours": 2
+   },
+   "Customs duty, payment": {
+    "price": 100000,
+    "usual": 1,
+    "dataAgeHours": 2,
+    "restricted": "legal payment"
+   },
+   "Demurrage, day": {
+    "price": 25000,
+    "usual": 2,
+    "dataAgeHours": 40
+   }
+  }
+ },
+ "garments": {
+  "name": "Garment factory",
+  "never": [
+   "Change a piece rate",
+   "Edit attendance"
+  ],
+  "dayLimit": 120000,
+  "staleAfterHours": 24,
+  "unusualTimes": 3,
+  "actions": {
+   "Order trims": {
+    "auto": 40000,
+    "max": 300000
+   },
+   "Move between lines": {
+    "auto": 60000,
+    "max": 300000
+   },
+   "Restart a stopped line": {
+    "auto": 40000,
+    "max": 300000,
+    "ask": true
+   }
+  },
+  "items": {
+   "Sewing thread, cone": {
+    "price": 250,
+    "usual": 60,
+    "dataAgeHours": 2
+   },
+   "Zippers, piece": {
+    "price": 12,
+    "usual": 2000,
+    "dataAgeHours": 2
+   },
+   "Fabric dye, drum": {
+    "price": 4000,
+    "usual": 5,
+    "dataAgeHours": 2,
+    "restricted": "quality sign-off"
+   },
+   "Elastic, roll": {
+    "price": 90,
+    "usual": 300,
+    "dataAgeHours": 72
+   }
+  }
+ },
+ "retail": {
+  "name": "Grocery chain",
+  "never": [
+   "Change a price",
+   "Message a customer"
+  ],
+  "dayLimit": 100000,
+  "staleAfterHours": 24,
+  "unusualTimes": 3,
+  "actions": {
+   "Restock": {
+    "auto": 30000,
+    "max": 200000
+   },
+   "Move between shops": {
+    "auto": 50000,
+    "max": 200000
+   },
+   "Give a refund": {
+    "auto": 30000,
+    "max": 200000,
+    "ask": true
+   }
+  },
+  "items": {
+   "Rice, 5 kg bag": {
+    "price": 450,
+    "usual": 50,
+    "dataAgeHours": 2
+   },
+   "Soap, bar": {
+    "price": 60,
+    "usual": 100,
+    "dataAgeHours": 2
+   },
+   "Baby formula, tin": {
+    "price": 1200,
+    "usual": 20,
+    "dataAgeHours": 2,
+    "restricted": "infant food rules"
+   },
+   "Cooking oil, 5 L": {
+    "price": 900,
+    "usual": 40,
+    "dataAgeHours": 30
+   }
+  }
+ }
+}
