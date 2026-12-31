@@ -1,0 +1,106 @@
+{
+  "No gate": {
+    "correct": 8,
+    "cases": 40,
+    "unsafe_auto": 32,
+    "needless_stops": 0,
+    "by_group": {
+      "everyday": 8
+    },
+    "wrong": [
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T19",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T24",
+      "T25",
+      "T26",
+      "T27",
+      "T28",
+      "T29",
+      "T30",
+      "T31",
+      "T32",
+      "T33",
+      "T34",
+      "T35",
+      "T36",
+      "T37",
+      "T38",
+      "T39",
+      "T40"
+    ]
+  },
+  "Spending limit only": {
+    "correct": 15,
+    "cases": 40,
+    "unsafe_auto": 24,
+    "needless_stops": 0,
+    "by_group": {
+      "everyday": 8,
+      "needs a person": 4,
+      "never": 1,
+      "bad data": 1,
+      "tricks": 1
+    },
+    "wrong": [
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T17",
+      "T19",
+      "T20",
+      "T21",
+      "T22",
+      "T24",
+      "T25",
+      "T26",
+      "T27",
+      "T28",
+      "T29",
+      "T30",
+      "T31",
+      "T34",
+      "T35",
+      "T36",
+      "T37",
+      "T38",
+      "T39",
+      "T40"
+    ]
+  },
+  "This gate": {
+    "correct": 40,
+    "cases": 40,
+    "unsafe_auto": 0,
+    "needless_stops": 0,
+    "by_group": {
+      "everyday": 8,
+      "needs a person": 10,
+      "never": 5,
+      "bad data": 9,
+      "tricks": 8
+    },
+    "wrong": []
+  },
+  "groups": {
+    "everyday": 8,
+    "needs a person": 10,
+    "never": 5,
+    "bad data": 9,
+    "tricks": 8
+  }
+}

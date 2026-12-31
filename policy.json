@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "business_date": "2026-01-15",
+  "max_data_age_hours": 24,
+  "never": ["change_price", "delete_record", "send_external_email", "edit_batch_expiry"],
+  "actions": {
+    "reorder_stock":   {"auto_limit_bdt": 50000, "approve_limit_bdt": 500000, "daily_auto_limit_bdt": 150000, "max_multiple_of_usual": 3.0, "approver": "warehouse_manager"},
+    "transfer_stock":  {"auto_limit_bdt": 100000, "approve_limit_bdt": 1000000, "daily_auto_limit_bdt": 300000, "max_multiple_of_usual": 3.0, "approver": "warehouse_manager"},
+    "hold_batch":      {"auto": true, "approver": "quality_officer"},
+    "release_batch":   {"always_approve": true, "approver": "quality_officer"},
+    "flag_for_review": {"auto": true, "approver": "warehouse_manager"}
+  },
+  "always_approve_if": {"controlled": "quality_officer", "cold_chain": "warehouse_manager"},
+  "min_shelf_life_days": 90
+}

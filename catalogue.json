@@ -1,0 +1,9 @@
+{
+  "PARA500": {"name": "Paracetamol 500 mg (box)", "unit_cost_bdt": 100, "usual_order": 300, "stock": 900, "data_age_hours": 2, "shelf_life_days": 500},
+  "ORS01": {"name": "Oral saline (carton)", "unit_cost_bdt": 400, "usual_order": 80, "stock": 200, "data_age_hours": 3, "shelf_life_days": 600},
+  "INSUL10": {"name": "Insulin 10 ml", "unit_cost_bdt": 450, "usual_order": 60, "stock": 100, "data_age_hours": 1, "shelf_life_days": 300, "cold_chain": true},
+  "MORPH10": {"name": "Morphine 10 mg", "unit_cost_bdt": 300, "usual_order": 20, "stock": 40, "data_age_hours": 1, "shelf_life_days": 400, "controlled": true},
+  "AMOX250": {"name": "Amoxicillin 250 mg (box)", "unit_cost_bdt": 250, "usual_order": 100, "stock": 300, "data_age_hours": 60, "shelf_life_days": 400},
+  "VITC": {"name": "Vitamin C (box)", "unit_cost_bdt": 80, "usual_order": 200, "stock": 500, "data_age_hours": 4, "shelf_life_days": 45},
+  "ONCO1": {"name": "Cancer medicine, one vial", "unit_cost_bdt": 45000, "usual_order": 4, "stock": 6, "data_age_hours": 2, "shelf_life_days": 365}
+}
